@@ -1,3 +1,5 @@
+# Wireframes
+
 ## Settings View
 ![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1595593802/Settings_page_u0c7an.png)
 
