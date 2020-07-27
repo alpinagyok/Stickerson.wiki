@@ -15,3 +15,9 @@
 ## Cart View
 ![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1595842432/Cart_page_vpzbso.png)
 
+## Orders View
+![TODO]()
+
+## Dashboard View
+![TODO]()
+
