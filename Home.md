@@ -9,15 +9,12 @@
 ## Product View
 ![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1595842440/Product_page_lshghu.png)
 
-## Settings View
-![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1595842435/Settings_page_1_r5vjrg.png)
+## Settings + Orders View (User Settings, Store Settings, Orders)
+![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1597759190/Copy_of_Settings_page_cnswwk.png)
 
 ## Cart View
 ![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1595842432/Cart_page_vpzbso.png)
 
-## Orders View
-![TODO]()
-
 ## Dashboard View
-![TODO]()
+![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1597759596/Dashboard_page_uhpaaq.png)
 
