@@ -1,5 +1,3 @@
-# Wireframes
-
 ## Landing View
 ![Image](https://res.cloudinary.com/dwwoxasih/image/upload/v1595842429/Landing_page_jicvyi.png)
 
